@@ -197,3 +197,36 @@ Con 70 mensajes semanales y una tasa de respuesta del 15%, son ~10 conversacione
 ---
 
 *Documento interno de Malphine Project. Última actualización: noviembre 2026.*
+
+---
+
+## 11. Cómo grabar la auditoría (video de 3 minutos)
+
+Herramienta: Loom (gratis), OBS o la grabación de pantalla del celular. Lo importante es que se vea tu cara o tu voz y su sitio al mismo tiempo.
+
+**Estructura fija:**
+
+| Minuto | Qué dices |
+|---|---|
+| 0:00 – 0:20 | “Hola [Nombre], soy Alan de Malphine Project. Revisé [negocio] y te voy a mostrar tres cosas concretas.” |
+| 0:20 – 1:00 | **Hallazgo 1 — claridad.** Muestras la pantalla y dices qué entiende un cliente nuevo en los primeros segundos. |
+| 1:00 – 1:40 | **Hallazgo 2 — contacto.** Enseñas dónde está (o no está) el botón de WhatsApp o el formulario, y qué pasa en celular. |
+| 1:40 – 2:20 | **Hallazgo 3 — velocidad o búsqueda.** Foto que pesa, texto que no se lee, título que no aparece en Google. |
+| 2:20 – 2:50 | **Qué haría yo.** Das la solución en una frase por hallazgo, sin tecnicismos. |
+| 2:50 – 3:00 | “Si quieres que lo implemente, te mando una propuesta. Si no, quédate con las recomendaciones. Buen día.” |
+
+**Reglas:**
+
+- Tres hallazgos, no diez. Los otros los guardas para la propuesta.
+- Nada de “tu sitio está feo”. Di qué pasa y qué se pierde.
+- Graba en horizontal, con buena luz y sin música.
+- Sube el video a Loom o YouTube como “no listado” y manda el enlace.
+- Nombre del archivo: `auditoria-[negocio]-[fecha]`.
+
+**Plantilla de mensaje de entrega:**
+
+> Hola [Nombre], aquí está tu auditoría: [enlace]. Son 3 minutos.
+>
+> Los tres puntos: [resumen en una línea cada uno].
+>
+> Si quieres que lo resuelva yo, dime y te paso propuesta con precio y tiempos. Si prefieres hacerlo por tu cuenta, con gusto te aclaro cualquier duda.
