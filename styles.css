@@ -74,3 +74,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .proof-top small{text-align:left}
   .stack-list span{font-size:10px}
 }
+
+/* Auditoría gratuita */
+.form-grid-full{grid-column:1/-1}
