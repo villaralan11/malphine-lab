@@ -79,3 +79,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .form-grid-full{grid-column:1/-1}
 .audit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:650px){.audit-grid{grid-template-columns:1fr}}
+
+/* Precios */
+.price-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.price-card .price{font:800 28px/1 var(--display);letter-spacing:-.02em;color:var(--white);margin:-4px 0 2px}
+.price-card .price small{font:600 10px var(--font);letter-spacing:.12em;color:var(--muted);margin-left:3px}
+.price-list{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.price-list li{position:relative;padding-left:16px;font-size:13px;line-height:1.55;color:var(--muted)}
+.price-list li::before{content:"";position:absolute;left:0;top:7px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.price-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:12px;line-height:1.55;color:#8f8f9a}
+.price-note{margin-top:22px;display:grid;gap:10px;max-width:780px}
+.price-note p{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
+.price-note strong{color:var(--white);font-weight:600}
+@media(max-width:900px){.price-grid{grid-template-columns:1fr}}
+.price-line{margin-top:14px!important;color:#c7c7ce!important;font-size:13px!important}
+.price-line strong{color:#fff;font-weight:600}
+.price-line a{color:#c7d1ff;border-bottom:1px solid #5d6783;padding-bottom:2px}

@@ -122,23 +122,68 @@ Registra todo en `prospectos.csv`. Si no lo registras, no existe.
 
 ---
 
-## 6. Precios sugeridos (ajústalos a tu criterio)
+## 6. Precios (Cancún, 2026)
 
-Rangos de referencia para el mercado local. El precio final depende del alcance.
+**Regla de oro: el precio no se dice en el primer mensaje.** Primero la auditoría, después el precio. Si sueltas el número antes de que vean el problema, todo se vuelve “está caro”.
 
-| Paquete | Incluye | Rango sugerido |
+| Paquete | Incluye | Precio |
 |---|---|---|
-| **Esencial** | Landing de una página, WhatsApp, formulario, SEO básico | $3,500 – $6,000 MXN |
-| **Negocio** | 4–6 secciones, galería, FAQ, Google Maps, analítica | $6,000 – $12,000 MXN |
-| **Catálogo** | Catálogo de productos o servicios, filtros, integración de pedidos | $12,000 – $25,000 MXN |
-| **Mantenimiento** | Cambios de contenido, respaldos, mejoras mensuales | $500 – $1,500 MXN/mes |
+| **Presencia** | 1 página con inicio, servicios, fotos y contacto. WhatsApp directo, formulario, Google Maps, SEO base. Dominio primer año incluido. | **$5,900** |
+| **Negocio** | 5 secciones, galería, menú o lista de precios, reseñas, horarios, analítica. Dominio incluido. | **$9,900** |
+| **Catálogo** | Catálogo con filtros, pedido por WhatsApp, panel para editar productos. Dominio incluido. | **$16,900** |
+| **Tienda en línea** | Pago con tarjeta, envíos, inventario, cuentas de cliente. | **$25,000+** |
+
+**Costos anuales y mensuales:**
+
+| Concepto | Precio | Nota |
+|---|---|---|
+| Dominio `.com` | $450 el primer año | Incluido en los paquetes. Renovación a partir del año 2 |
+| Hosting | $0 | Vercel, va incluido |
+| Mantenimiento | **$500 / mes** | Opcional. Cambios de texto, fotos, respaldos y que el sitio siga arriba |
+
+**Sobre los $500 de mantenimiento:** está bien para arrancar, pero ponle límites por escrito.
+
+- Incluye hasta **2 cambios al mes** (textos, fotos, precios, horarios).
+- Incluye respaldo y revisión de que el sitio cargue.
+- **No** incluye secciones nuevas ni rediseños; eso se cotiza aparte.
+- Cuando tengas 5 clientes de mantenimiento, súbelo a $800.
 
 **Reglas de cobro:**
 
 - 50% al iniciar, 50% al publicar.
-- El dominio y el hosting se cobran aparte y a nombre del cliente.
-- Máximo 2 rondas de cambios incluidas; lo extra se cotiza.
+- El dominio queda **a nombre del cliente** desde el día uno. Tú lo configuras, no lo retienes.
+- Máximo 2 rondas de cambios incluidas en el proyecto.
 - Todo por escrito antes de empezar, aunque sea un mensaje de WhatsApp con el resumen.
+- No des “precio especial” sin quitar algo del alcance.
+
+### 6.1 Cómo presentar la oferta cuando te contestan
+
+Cuando te dicen “sí, mándame la auditoría” o preguntan a qué te dedicas:
+
+> Sí, a eso me dedico: hago páginas web para negocios de Cancún.
+>
+> La tuya quedaría con el nombre y el dominio que tú elijas —por ejemplo tunegocio.com— con tus fotos, tus precios, tu WhatsApp y tu ubicación. Queda lista en 7 días y el dominio del primer año va incluido.
+>
+> Pero antes de venderte nada te mando la revisión gratis de lo que ya tienes, para que veas si de verdad te conviene.
+
+### 6.2 Cómo decir el precio (solo después de la auditoría)
+
+> Te lo dejo claro para que no haya sorpresas: la página completa queda en **$[precio]**, con el dominio que tú quieras y lista en 7 días. Ese precio incluye el diseño, el dominio del primer año y que aparezca bien en Google.
+>
+> El mantenimiento es aparte y es opcional: **$500 al mes**, e incluye hasta dos cambios mensuales, respaldos y que el sitio siga funcionando. Si no lo quieres, la página sigue igual de bien; solo me avisas cuando necesites un cambio.
+>
+> Se paga 50% para empezar y 50% cuando la veas publicada.
+>
+> ¿Te mando la propuesta por escrito?
+
+### 6.3 Objeciones de precio
+
+| Objeción | Respuesta |
+|---|---|
+| “$5,900 está caro” | “¿Comparado con qué? Un letrero o unos volantes te cuestan parecido y duran una semana. Esto te dura años y trabaja 24/7. Si el presupuesto está apretado, hacemos la versión de una página y luego la crecemos.” |
+| “¿Por qué $500 al mes si ya pagué?” | “Porque la página no es un mueble: cambian precios, fotos, horarios. Los $500 cubren dos cambios al mes, respaldos y que no se caiga. Si no lo quieres, no pasa nada, la página sigue tuya.” |
+| “Mi sobrino me la hace gratis” | “Puede ser. ¿Y quién la sube, le paga el dominio y la arregla cuando algo se rompa? Yo te la dejo funcionando y con quién responder.” |
+| “¿El dominio es mío?” | “Sí, queda a tu nombre y con tus datos. Yo solo lo configuro. Si algún día trabajas con alguien más, te lo llevas.” |
 
 ---
 
