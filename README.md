@@ -47,50 +47,35 @@ Malphine Project construye **una página que hace ese trabajo**: explica, genera
 
 ---
 
-## Demos publicadas
+## Proyectos publicados
 
-Cada demo es un sitio independiente, con datos de ejemplo y contacto real de Malphine Project.
+Tres proyectos propios, cada uno con un objetivo distinto: plataforma con usuarios, producto educativo y sitio informativo para negocio local.
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://malphine-demo-mododeviaje.vercel.app">
-        <img src="assets/demos/mododeviaje.jpg" alt="Demo agencia de viajes" width="100%"/>
+    <td width="33%" align="center" valign="top">
+      <a href="https://limpiamx.vercel.app">
+        <img src="assets/demos/limpiamx.jpg" alt="LimpiaMX — marketplace de servicios de limpieza" width="100%"/>
       </a>
-      <br/><b>Agencia de viajes</b><br/>
-      <sub>Servicios, viajes a medida y viajes en grupo<br/><a href="https://malphine-demo-mododeviaje.vercel.app">abrir demo ↗</a></sub>
+      <br/><b>LimpiaMX</b><br/>
+      <sub>Marketplace · Servicios<br/>Next.js · TypeScript · Firebase<br/><a href="https://limpiamx.vercel.app">visitar proyecto ↗</a></sub>
     </td>
-    <td width="50%" align="center">
-      <a href="https://malphine-demo-cecyt.vercel.app">
-        <img src="assets/demos/cecyt.jpg" alt="Demo plataforma educativa" width="100%"/>
+    <td width="33%" align="center" valign="top">
+      <a href="https://cecyt3-lab.vercel.app">
+        <img src="assets/demos/cecyt.jpg" alt="CECyT 3 Lab — laboratorio virtual" width="100%"/>
       </a>
-      <br/><b>Plataforma educativa</b><br/>
-      <sub>Materias, método y proyectos<br/><a href="https://malphine-demo-cecyt.vercel.app">abrir demo ↗</a></sub>
+      <br/><b>CECyT 3 Lab</b><br/>
+      <sub>Educación · Plataforma interactiva<br/>Next.js · TypeScript · Educación<br/><a href="https://cecyt3-lab.vercel.app">visitar proyecto ↗</a></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://malphine-demo-limpiamx.vercel.app">
-        <img src="assets/demos/limpiamx.jpg" alt="Demo marketplace de servicios" width="100%"/>
+    <td width="33%" align="center" valign="top">
+      <a href="https://tacos-el-compadre.vercel.app">
+        <img src="assets/demos/tacos.jpg" alt="Tacos El Compadre — sitio para negocio local" width="100%"/>
       </a>
-      <br/><b>Marketplace de servicios</b><br/>
-      <sub>Perfiles, ciudades y solicitudes<br/><a href="https://malphine-demo-limpiamx.vercel.app">abrir demo ↗</a></sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://malphine-demo-tacos.vercel.app">
-        <img src="assets/demos/tacos.jpg" alt="Demo negocio de comida" width="100%"/>
-      </a>
-      <br/><b>Negocio de comida</b><br/>
-      <sub>Menú digital y pedidos por WhatsApp<br/><a href="https://malphine-demo-tacos.vercel.app">abrir demo ↗</a></sub>
+      <br/><b>Tacos El Compadre</b><br/>
+      <sub>Negocio local · Sitio informativo<br/>HTML · CSS · JavaScript<br/><a href="https://tacos-el-compadre.vercel.app">visitar proyecto ↗</a></sub>
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/villaralan11/malphine-demos"><img src="https://img.shields.io/badge/Código_de_las_demos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo de demos"/></a>
-</p>
-
----
 
 ## Cómo trabajamos
 
@@ -142,4 +127,4 @@ Abre `http://localhost:3000`.
   <a href="https://malphine-project.vercel.app"><img src="https://img.shields.io/badge/Portafolio-malphine--project.vercel.app-0b1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
 </p>
 
-<sub>Las demos usan contenido de ejemplo. Los proyectos propios y las capturas son reales; no se atribuyen clientes ni resultados comerciales que no existan.</sub>
+<sub>Los proyectos y las capturas son reales. No se atribuyen clientes ni resultados comerciales que no existan.</sub>
