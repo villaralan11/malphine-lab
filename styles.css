@@ -77,3 +77,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 /* Auditoría gratuita */
 .form-grid-full{grid-column:1/-1}
+.audit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:650px){.audit-grid{grid-template-columns:1fr}}
