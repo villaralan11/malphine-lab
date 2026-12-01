@@ -48,12 +48,51 @@ if ('IntersectionObserver' in window && !reduceMotion) {
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
 
+const heroVideo = document.querySelector('#hero-video');
+const videoToggle = document.querySelector('#video-toggle');
+
+function syncVideoToggle() {
+  if (!heroVideo || !videoToggle) return;
+  const paused = heroVideo.paused;
+  videoToggle.setAttribute('aria-label', paused ? 'Reproducir video' : 'Pausar video');
+  videoToggle.querySelector('.video-toggle-icon').textContent = paused ? '▶' : 'Ⅱ';
+  videoToggle.querySelector('.video-toggle-text').textContent = paused ? 'Reproducir' : 'Pausar';
+}
+
+if (heroVideo) {
+  if (reduceMotion) {
+    heroVideo.removeAttribute('autoplay');
+    heroVideo.pause();
+  } else {
+    heroVideo.play().catch(() => {});
+  }
+  heroVideo.addEventListener('play', syncVideoToggle);
+  heroVideo.addEventListener('pause', syncVideoToggle);
+  syncVideoToggle();
+}
+
+videoToggle?.addEventListener('click', async () => {
+  if (!heroVideo) return;
+  if (heroVideo.paused) {
+    try {
+      await heroVideo.play();
+    } catch {
+      syncVideoToggle();
+    }
+  } else {
+    heroVideo.pause();
+  }
+});
+
 const form = document.querySelector('#quote-form');
 const projectType = document.querySelector('#project-type');
 const websiteField = document.querySelector('#website-field');
 const formNote = document.querySelector('#form-note');
 const copyButton = document.querySelector('#copy-request');
+const whatsappButton = document.querySelector('#whatsapp-request');
 const requestPreview = document.querySelector('#request-preview');
+const contactEmail = 'villaralan11@gmail.com';
+const whatsappNumber = '525660490358';
 
 function syncWebsiteField() {
   if (!websiteField || !projectType) return;
@@ -137,10 +176,23 @@ form?.addEventListener('submit', (event) => {
   if (!validateRequest()) return;
 
   const request = getRequest();
-  const subject = encodeURIComponent(request.subject);
-  const body = encodeURIComponent(request.body);
-  setFormNote('Abriendo tu aplicación de correo. Si no se abre, usa “Copiar solicitud” para compartirla por otro canal.', 'success');
-  window.location.href = `mailto:villaralan11@gmail.com?subject=${subject}&body=${body}`;
+  const gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1'
+    + `&to=${encodeURIComponent(contactEmail)}`
+    + `&su=${encodeURIComponent(request.subject)}`
+    + `&body=${encodeURIComponent(request.body)}`;
+
+  setFormNote('Abriendo Gmail con tu solicitud lista. Revisa el mensaje y presiona “Enviar”.', 'success');
+  window.open(gmailUrl, '_blank', 'noopener');
+});
+
+whatsappButton?.addEventListener('click', () => {
+  if (!validateRequest()) return;
+
+  const request = getRequest();
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(request.body)}`;
+
+  setFormNote('Abriendo WhatsApp con tu solicitud personalizada. Revisa el mensaje y presiona “Enviar”.', 'success');
+  window.open(whatsappUrl, '_blank', 'noopener');
 });
 
 copyButton?.addEventListener('click', async () => {

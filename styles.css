@@ -28,8 +28,10 @@
 .field-optional{float:right;color:#8f8f9a;font-size:10px;font-weight:400;text-transform:uppercase;letter-spacing:.5px}
 .quote-form label[hidden],.request-preview[hidden]{display:none!important}
 .checkline a{color:#e0e5f7;text-decoration:underline;text-underline-offset:3px}
-.form-actions{display:flex;gap:12px}
-.form-actions .btn{flex:1;width:auto;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.form-actions{display:flex;flex-wrap:wrap;gap:12px}
+.form-actions .btn{flex:1 1 150px;width:auto;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.whatsapp-button{border:1px solid #2f6b4f;background:#12281f;color:#d8f3e4;cursor:pointer}
+.whatsapp-button:hover{background:#19392c}
 .copy-button{border:1px solid #454550;background:transparent;color:#ededf2;cursor:pointer}
 .copy-button:hover{background:#1c1c23}
 .form-note{margin-top:16px;color:#a6a6b1;font-size:12px;line-height:1.6}
@@ -95,3 +97,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .price-line{margin-top:14px!important;color:#c7c7ce!important;font-size:13px!important}
 .price-line strong{color:#fff;font-weight:600}
 .price-line a{color:#c7d1ff;border-bottom:1px solid #5d6783;padding-bottom:2px}
+
+/* Video del hero */
+.video-window{width:min(520px,100%);height:auto;background:#07080a;box-shadow:0 30px 100px #0009,0 0 70px #8095ff14}
+.video-window .window-top{gap:12px}
+.window-status{color:#aab5d4;font-size:8px;white-space:nowrap}
+.video-shell{position:relative;isolation:isolate;aspect-ratio:16/9;overflow:hidden;background:#08090b}
+.hero-video{display:block;width:100%;height:100%;object-fit:cover;filter:invert(1);mix-blend-mode:screen;opacity:.96}
+.video-vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at center,transparent 42%,rgba(8,9,11,.38) 100%)}
+.video-toggle{position:absolute;right:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid #ffffff24;border-radius:999px;background:#08090bbd;backdrop-filter:blur(12px);color:#e5e8f2;font:600 10px var(--font);cursor:pointer;transition:background .2s,border-color .2s}
+.video-toggle:hover{background:#171922;border-color:#ffffff55}
+.video-toggle-icon{font-size:11px;line-height:1;color:#c7d1ff}
+@media(max-width:650px){
+  .window-status{display:none}
+  .video-toggle{right:10px;bottom:10px;padding:7px 9px}
+}
