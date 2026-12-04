@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://malphine-project.vercel.app/sitemap.xml
