@@ -64,6 +64,7 @@ malphine-lab/
 │   └── desktop-full3.png
 ├── .github/workflows/pages.yml  # Deploy automático
 ├── TODO.md                 # Pendientes
+├── LICENSE                 # MIT License
 └── README.md
 ```
 
