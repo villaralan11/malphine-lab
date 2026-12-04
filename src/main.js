@@ -53,8 +53,8 @@ form?.addEventListener('submit', (event) => {
   const message = String(data.get('message') || '').trim();
   const subject = encodeURIComponent(`Solicitud de cotización — ${business || name}`);
   const body = encodeURIComponent(`Hola Malphine Lab,\n\nSoy ${name} (${email})${business ? ` de ${business}` : ''}.\n\nTipo de proyecto: ${project}\n\n${message || 'Me gustaría conocer más sobre sus servicios.'}\n\nGracias.`);
-  if (status) status.textContent = 'Abriendo tu correo… si no se abre, escríbenos a hola@malphinelab.mx';
-  window.location.href = `mailto:hola@malphinelab.mx?subject=${subject}&body=${body}`;
+  if (status) status.textContent = 'Abriendo tu correo… si no se abre, escríbenos a alan.antonio.contacto@gmail.com';
+  window.location.href = `mailto:alan.antonio.contacto@gmail.com?subject=${subject}&body=${body}`;
   setTimeout(() => { if (status) status.textContent = 'Tu solicitud está lista para enviar en tu app de correo.'; }, 600);
 });
 
