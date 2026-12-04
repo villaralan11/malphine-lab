@@ -212,6 +212,13 @@ h2 i { font-style:normal; color:var(--deep); }
 .project-card:hover .project-shine { transform:translateX(120%); }
 .project-violet { background:var(--cream); }
 .project-violet::after { content:''; position:absolute; inset:0; background:linear-gradient(135deg,transparent 50%,rgba(10,13,15,.16)); }
+/* Proyecto real: Estudia AI (producto en producción) */
+.project-lime { background:linear-gradient(160deg,#DCFB77 0%,#A9DC3E 100%); }
+.project-lime::after { content:''; position:absolute; inset:0; background:linear-gradient(135deg,transparent 52%,rgba(10,13,15,.18)); }
+.project-chat { position:absolute; z-index:1; left:34px; right:34px; top:56px; display:flex; flex-direction:column; gap:12px; }
+.project-chat i { display:block; background:rgba(244,246,245,.94); border-radius:14px; padding:12px 16px; font-family:var(--mono); font-size:11px; font-style:normal; line-height:1.4; color:var(--ink); box-shadow:0 10px 24px rgba(10,13,15,.14); }
+.project-chat i:first-child { align-self:flex-start; max-width:78%; border-bottom-left-radius:4px; }
+.project-chat i:last-child { align-self:flex-end; max-width:62%; background:var(--ink); color:var(--aqua); border-bottom-right-radius:4px; }
 .project-orb { position:absolute; border-radius:50%; }
 .orb-a { width:290px; height:290px; background:var(--paper); top:76px; left:22%; box-shadow:0 0 0 36px rgba(244,246,245,.35),0 0 0 72px rgba(244,246,245,.16); animation:float-b 9s ease-in-out infinite; }
 .orb-b { width:100px; height:100px; background:var(--ink); right:16%; top:40px; animation:float-a 7s ease-in-out infinite; }

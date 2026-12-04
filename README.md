@@ -26,7 +26,7 @@
 - **Micro-interacciones** — Brillo en botones, tilt 3D sutil en tarjetas, brillo diagonal en proyectos, flechas deslizantes
 - **Servicios** — 4 tarjetas (landing, web empresarial, catálogo/tienda, mantenimiento) con tags y CTAs
 - **Proceso** — 4 pasos visuales (Descubrimos → Diseñamos → Desarrollamos → Lanzamos)
-- **Proyectos** — 3 conceptos con visuales generados (Norte Studio, Casa Marea, Objeto Común)
+- **Proyectos** — producto real en producción (Estudia AI) + 2 conceptos con visuales generados (Casa Marea, Objeto Común)
 - **Paquetes** — 3 niveles (Landing / Web empresarial / Catálogo) con plan destacado con borde degradado
 - **FAQ** — 6 preguntas con acordeón accesible (icono rota y se rellena al abrir)
 - **Cotización** — Formulario glass con validación, preselección de plan desde botones, canales Messenger/Facebook/correo
@@ -99,7 +99,7 @@ python3 -m http.server 3000
 | Servicios | `#servicios` | 4 tarjetas: Landing, Web empresarial, Catálogo/tienda, Mantenimiento |
 | Manifiesto | — | Filosofía con animación rotativa de fondo |
 | Proceso | `#proceso` | 4 pasos: Descubrimos → Diseñamos → Desarrollamos → Lanzamos |
-| Proyectos | `#proyectos` | 3 conceptos: Norte Studio, Casa Marea, Objeto Común |
+| Proyectos | `#proyectos` | **Estudia AI** (producto real, fullstack con IA) + 2 conceptos: Casa Marea, Objeto Común |
 | Paquetes | `#paquetes` | 3 niveles con plan destacado (borde degradado) |
 | Cita | — | Quote animada con comilla gigante rotativa |
 | FAQ | `#faq` | 6 preguntas acordeón accesibles |
